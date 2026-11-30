@@ -9,6 +9,7 @@ tags:
 > [!info] Booklet · Sportgeschichte (HS26)
 > Tous les thèmes du cours, dans l'ordre. Il se met à jour tout seul quand un thème change ; un **nouveau** thème s'ajoute ici à la main (voir [[Standards-de-note]]).
 > **Course Map :** [[HS26 - Sportgeschichte]] · **PDF (A5) :** [télécharger](https://aidraxowl.github.io/NEXUS/booklets/booklet-sport.pdf) (régénéré à chaque publication).
+> **Abréviations :** LZ = Lernziel (objectif d'apprentissage) · VU = Vorunterricht (instruction préparatoire) · ESSM = Eidgenössische Sportschule Magglingen (École fédérale de sport de Macolin).
 
 ## 1. Sport dans l'Antiquité
 
