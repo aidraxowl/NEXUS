@@ -7,6 +7,7 @@ aliases:
 tags:
   - type/concept
   - cours/lead
+  - cours/milsoz
 ---
 
 > [!abstract] L'essentiel
@@ -66,7 +67,8 @@ flowchart LR
 | [[Retransformation de l'identité du soldat]] | Mouvement inverse, causé par le retour à la défense | Ne pas lui attribuer la cause de Moskos (conscription) |
 
 ## Liens
-- **Thème :** [[Transformation de l'identité du soldat]]
+- **Thème :** [[Transformation de l'identité du soldat]] · [[Militaire, cas particulier ou organisation ordinaire]]
+- **MilSoz :** le modèle soutient la thèse de la convergence ([[Thèses sur la singularité du militaire]], V11)
 - **Proche de :** [[Identité du soldat]] · [[Retransformation de l'identité du soldat]] · [[Institution]] · [[Organisation]]
 - **Penseur :** [[Charles Moskos]]
 - **U-Fragen :** [[UF Lead V08]]

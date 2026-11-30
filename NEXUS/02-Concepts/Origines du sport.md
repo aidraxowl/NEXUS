@@ -46,6 +46,7 @@ tags:
 - D'autres sports ont autant d'éléments de « chasse » (rugby, hockey, handball, basket).
 - Facteurs simples ignorés : règles faciles, peu de matériel, accessible aux pauvres.
 - Vision masculine de la chasse : n'explique pas le football féminin.
+- **Explications sociales du cours (V09)** : Schulze-Marmeling voit une affinité avec le travail industriel (robustesse, engagement, mais aussi intelligence et ruse) et une infrastructure simple ; Brändle/Koller citent la séparation travail-loisir, le soutien des élites, l'identité locale dans les grandes villes (culture du pub) et des compétitions passionnantes (FA Cup). Voir [[Football moderne]].
 
 ## Comparaison / Pièges
 | Concept | Différence clé | ⚠️ Piège |
@@ -55,7 +56,7 @@ tags:
 
 ## Liens
 - **Thème :** [[Sport dans l'Antiquité]]
-- **Proche de :** [[Sport]], [[Agon]], [[Olympies antiques]]
+- **Proche de :** [[Sport]], [[Agon]], [[Olympies antiques]], [[Football moderne]]
 - **U-Fragen :** [[UF Sport V01]]
 
 ## Questions de compréhension
@@ -63,4 +64,4 @@ tags:
 > Le football remplacerait la chasse préhistorique : ballon = arme, but = proie, tactique de meute, courage, précision. Contre : explication biologique invérifiable qui ignore la diffusion historique (Empire britannique, médias) ; d'autres sports ont les mêmes éléments ; la popularité varie selon les cultures.
 
 ## Sources
-- [[NB Sport V01 - 20260917]] · Script p. 9–10 · Morris, *Das Spiel*, 1984
+- [[NB Sport V01 - 20260917]] · [[NB Sport V09 - 20261126]] · Script p. 9–10 · Morris, *Das Spiel*, 1984

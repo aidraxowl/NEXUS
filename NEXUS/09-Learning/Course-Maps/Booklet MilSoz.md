@@ -40,12 +40,30 @@ tags:
 
 ---
 
-## 6. Fondements de la sociologie militaire
+## 6. Liberté et sécurité
+
+![[Liberté et sécurité]]
+
+---
+
+## 7. Fondements de la sociologie militaire
 
 ![[Fondements de la sociologie militaire]]
 
 ---
 
-## 7. Pouvoir, domination et violence
+## 8. Pouvoir, domination et violence
 
 ![[Pouvoir, domination et violence]]
+
+---
+
+## 9. Militaire, cas particulier ou organisation ordinaire
+
+![[Militaire, cas particulier ou organisation ordinaire]]
+
+---
+
+## 10. Armée et police
+
+![[Armée et police]]

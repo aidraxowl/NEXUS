@@ -94,3 +94,12 @@ tags:
 > [!question]- 19. (Test 1) Même marché : a) les revenus réels augmentent de 10 % ; b) des stations de vélos gratuites sont installées ; c) la part des 0–18 ans augmente ; d) le prix au kilomètre du taxi augmente ; e) la ville décide de geler les salaires (« Nullrunde »).
 > **Réponse :** 🎓 a), b), c) : déplacement ; d) mouvement **le long** de la demande ; e) **aucun** déplacement. Sens et raison (complément, pas dans le corrigé) : a) droite (bien normal) ; b) gauche (substitut gratuit) ; c) gauche (moins de clients solvables) ; e) le revenu nominal ne change pas.
 > **Concepts :** [[Demande]]
+
+## Test 2 (12.11.2026) : questions du test
+
+> [!info] Pas de corrigé distribué
+> Les réponses ci-dessous sont les miennes, à comparer avec le corrigé s'il arrive (🎓 à ajouter alors).
+
+> [!question]- 20. (MC, Test 2) Sur un marché de concurrence parfaite, le prix monte et la quantité échangée baisse. Cause possible ? a) le nombre d'offreurs a augmenté ; b) les coûts de production ont augmenté ; c) le revenu des acheteurs a augmenté ; d) le prix d'un bien complémentaire a baissé.
+> **Réponse :** b). P ↑ et Q ↓ ensemble = l'offre recule (vers la gauche). a) déplace l'offre à droite (P ↓, Q ↑) ; c) et d) déplacent la demande à droite (P ↑, Q ↑).
+> **Concepts :** [[Équilibre de marché]], [[Offre]]

@@ -74,7 +74,7 @@ tags:
 
 ## Liens
 - **Thème :** [[Entreprise en concurrence parfaite]]
-- **Proche de :** [[Raisonnement marginal]], [[Courbes de coûts]], [[Offre]], [[Structure de marché]], [[Fermeture et sortie du marché]]
+- **Proche de :** [[Raisonnement marginal]], [[Courbes de coûts]], [[Offre]], [[Structure de marché]], [[Fermeture et sortie du marché]], [[Monopole]] (même règle GE = GK, mais GE < P)
 - **U-Fragen :** [[UF VWL V08]]
 
 ## Questions de compréhension

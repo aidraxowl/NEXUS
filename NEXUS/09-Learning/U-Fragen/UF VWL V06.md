@@ -70,3 +70,12 @@ tags:
 > [!question]- 13. (MC) La hausse du prix le long de la courbe d'offre entraîne : a) une hausse du surplus du producteur ; b) une baisse du surplus du producteur ; c) une amélioration de l'équilibre de marché ; d) toutes les réponses sont justes.
 > **Réponse :** a). Les producteurs existants reçoivent plus par unité et de nouveaux producteurs entrent.
 > **Concepts :** [[Surplus du consommateur et du producteur]]
+
+## Test 2 (12.11.2026) : questions du test
+
+> [!info] Pas de corrigé distribué
+> Les réponses ci-dessous sont les miennes, à comparer avec le corrigé s'il arrive (🎓 à ajouter alors).
+
+> [!question]- 14. (Test 2, Aufgabe 3) Les coûts de production des cellules solaires ont fortement baissé. a) Dessinez l'effet sur le prix et la quantité. b) Que deviennent le surplus du consommateur et celui du producteur ? c) Si l'offre est très élastique, qui profite le plus de la baisse des coûts ?
+> **Réponse :** a) Coûts ↓ -> offre vers la droite (S1 -> S2) : P ↓, Q ↑. b) Surplus du consommateur ↑ nettement (prix plus bas, plus d'acheteurs : le triangle sous la demande et au-dessus du prix grandit). Surplus du producteur : nouveau triangle au-dessus de S2 et sous P2 ; l'effet net est ambigu (prix plus bas, mais coûts plus bas et quantité plus grande). c) Les **consommateurs** : avec une offre très élastique (presque horizontale), le prix baisse de presque tout le montant de la baisse des coûts ; le surplus du producteur reste petit. Logique de l'incidence : le côté le plus élastique garde peu du gain.
+> **Concepts :** [[Surplus du consommateur et du producteur]], [[Équilibre de marché]], [[Incidence fiscale]]

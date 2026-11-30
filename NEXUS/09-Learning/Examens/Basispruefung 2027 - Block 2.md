@@ -29,8 +29,11 @@ tags:
 7. [[Production et coûts]]
 8. [[Entreprise en concurrence parfaite]]
 9. [[Interventions sur les marchés]]
+10. [[Monopole et pouvoir de marché]]
+11. [[Concurrence monopolistique et oligopole]]
+12. [[Théorie des jeux]]
 
-**U-Fragen :** [[UF VWL V01|V01]] · [[UF VWL V02|V02]] · [[UF VWL V03|V03]] · [[UF VWL V04|V04]] · [[UF VWL V05|V05]] · [[UF VWL V06|V06]] · [[UF VWL V07|V07]] · [[UF VWL V08|V08]] · [[UF VWL V09|V09]]
+**U-Fragen :** [[UF VWL V01|V01]] · [[UF VWL V02|V02]] · [[UF VWL V03|V03]] · [[UF VWL V04|V04]] · [[UF VWL V05|V05]] · [[UF VWL V06|V06]] · [[UF VWL V07|V07]] · [[UF VWL V08|V08]] · [[UF VWL V09|V09]] · [[UF VWL V10|V10]] · [[UF VWL V11|V11]] · [[UF VWL V12|V12]]
 
 ## Geschichte I & II
 
@@ -40,12 +43,13 @@ tags:
 1. [[Grande-Bretagne dans le monde]]
 2. [[Idéologies dominantes en Grande-Bretagne]]
 3. [[Industrialisation de la Grande-Bretagne]]
-4. [[Pauvreté, prison et police en Grande-Bretagne]]
-5. [[Empire et société britannique]]
-6. [[Genre et sexualité dans la Grande-Bretagne victorienne]]
-7. [[Classes et culture de masse en Grande-Bretagne]]
+4. [[Urbanisation et misère sociale en Grande-Bretagne]]
+5. [[Pauvreté, prison et police en Grande-Bretagne]]
+6. [[Empire et société britannique]]
+7. [[Genre et sexualité dans la Grande-Bretagne victorienne]]
+8. [[Classes et culture de masse en Grande-Bretagne]]
 
-**U-Fragen :** [[UF Gesch V01|V01]] · [[UF Gesch V02|V02]] · [[UF Gesch V03|V03]] · [[UF Gesch V06|V06]] · [[UF Gesch V07|V07]] · [[UF Gesch V08|V08]] · [[UF Gesch V09|V09]]
+**U-Fragen :** [[UF Gesch V01|V01]] · [[UF Gesch V02|V02]] · [[UF Gesch V03|V03]] · [[UF Gesch V05|V05]] · [[UF Gesch V06|V06]] · [[UF Gesch V07|V07]] · [[UF Gesch V08|V08]] · [[UF Gesch V09|V09]]
 
 ## Militärpsychologie und -pädagogik I & II
 

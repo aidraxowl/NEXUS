@@ -96,3 +96,20 @@ tags:
 > [!question]- 20. Vrai ou faux ? « En concurrence parfaite, la firme maximise son profit en produisant au minimum de son coût moyen. »
 > **Réponse :** Faux à court terme : elle produit là où P = GK, qui peut être au-dessus ou en dessous de l'optimum d'exploitation. C'est seulement à l'équilibre de long terme que P = GK = min DK.
 > **Concepts :** [[Maximisation du profit]], [[Condition de profit nul]]
+
+## Test 2 (12.11.2026) : questions du test
+
+> [!info] Pas de corrigé distribué
+> Les réponses ci-dessous sont les miennes, à comparer avec le corrigé s'il arrive (🎓 à ajouter alors).
+
+> [!question]- 21. (MC, Test 2) Si la production d'une firme en concurrence parfaite double, sa recette totale va : a) doubler ; b) plus que doubler ; c) moins que doubler ; d) évoluer de façon incertaine, car le prix peut monter ou baisser.
+> **Réponse :** a). La firme est preneuse de prix : R = P × Q avec P constant, donc R double. d) est le piège : une seule firme ne fait pas bouger le prix.
+> **Concepts :** [[Maximisation du profit]]
+
+> [!question]- 22. (MC, Test 2) Sur un marché de concurrence parfaite : a) des entreprises fixent leur prix ; b) il y a beaucoup d'acheteurs et de vendeurs ; c) il peut y avoir quelques vendeurs dominants ; d) il y a des barrières à l'entrée.
+> **Réponse :** b). a), c) et d) décrivent du pouvoir de marché (monopole, oligopole).
+> **Concepts :** [[Structure de marché]]
+
+> [!question]- 23. (Test 2, Aufgabe 1) Quelles sont les propriétés d'un marché de concurrence parfaite ? Ces marchés en sont-ils proches ? a) stylos à bille ; b) bière ; c) voitures ; d) pétrole ; e) maïs.
+> **Réponse :** Propriétés : beaucoup d'acheteurs et de vendeurs ; biens identiques ; entrée libre et sortie sans coût ; information élevée -> tous preneurs de prix. a) Stylos : beaucoup de fabricants, mais marques et designs différenciés -> plutôt concurrence monopolistique ; le stylo basique s'approche de la concurrence parfaite. b) Bière : marques différenciées, quelques grands groupes -> loin de la concurrence parfaite (oligopole / concurrence monopolistique). c) Voitures : peu de constructeurs, produits très différenciés, coûts d'entrée énormes -> oligopole. d) Pétrole : produit presque homogène, mais offre concentrée et cartel (OPEP) -> oligopole. e) Maïs : produit homogène, très nombreux producteurs, prix mondial -> proche de la concurrence parfaite (réserve : subventions et protection agricoles).
+> **Concepts :** [[Structure de marché]], [[Concurrence monopolistique]], [[Oligopole]]

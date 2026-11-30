@@ -37,6 +37,13 @@ mindmap
       Système de fabrique
       Démocratie carbone
       Chartisme
+    Urbanisation et misère
+      Thomas Malthus
+      Urbanisation
+      Santé publique
+      Logement ouvrier
+      Slumming
+      Enquête sociale
     Pauvreté, prison, police
       Loi sur les pauvres de 1834
       Pénitencier
@@ -73,7 +80,7 @@ mindmap
 | V02 | 07.10 | « Ruling Ideologies » | [[NB Gesch V02 - 20261007]] | [[UF Gesch V02]] | [[Idéologies dominantes en Grande-Bretagne]] |
 | V03 | 14.10 | « Industrial Revolution » | [[NB Gesch V03 - 20261014]] | [[UF Gesch V03]] | [[Industrialisation de la Grande-Bretagne]] |
 | V04 | 21.10 | annulée |  |  |  |
-| V05 | 28.10 | « The Bitter Cry of Outcast London » |  |  |  |
+| V05 | 28.10 | « The Bitter Cry of Outcast London » | [[NB Gesch V05 - 20261028]] | [[UF Gesch V05]] | [[Urbanisation et misère sociale en Grande-Bretagne]] |
 | V06 | 04.11 | « Dealing with Deviance » | [[NB Gesch V06 - 20261104]] | [[UF Gesch V06]] | [[Pauvreté, prison et police en Grande-Bretagne]] |
 | V07 | 11.11 | « The Empire strikes back » | [[NB Gesch V07 - 20261111]] | [[UF Gesch V07]] | [[Empire et société britannique]] |
 | V08 | 18.11 | « Victorian Morality? » | [[NB Gesch V08 - 20261118]] | [[UF Gesch V08]] | [[Genre et sexualité dans la Grande-Bretagne victorienne]] |
@@ -86,10 +93,11 @@ mindmap
 1. [[Grande-Bretagne dans le monde]] · V01
 2. [[Idéologies dominantes en Grande-Bretagne]] · V02
 3. [[Industrialisation de la Grande-Bretagne]] · V03
-4. [[Pauvreté, prison et police en Grande-Bretagne]] · V06
-5. [[Empire et société britannique]] · V07
-6. [[Genre et sexualité dans la Grande-Bretagne victorienne]] · V08
-7. [[Classes et culture de masse en Grande-Bretagne]] · V09
+4. [[Urbanisation et misère sociale en Grande-Bretagne]] · V05
+5. [[Pauvreté, prison et police en Grande-Bretagne]] · V06
+6. [[Empire et société britannique]] · V07
+7. [[Genre et sexualité dans la Grande-Bretagne victorienne]] · V08
+8. [[Classes et culture de masse en Grande-Bretagne]] · V09
 
 ## ⚠️ Infos examen
 - Interpretationsarbeit (Quelleninterpretation, 1 200 mots) : 25.11.2026, 23:59, sur Moodle ; réussite obligatoire pour être admis à l'examen
@@ -97,4 +105,4 @@ mindmap
 - Une question par chapitre ; l'Erinnerungskultur revient systématiquement
 - Pas de réponse récitée : construire un argument
 - Toutes les infos importantes sont données en cours : compléter les notes brutes avec l'oral
-- Notes V06–V09 rédigées à partir des scripts HS25 (numérotés V à VIII, décalés d'une séance) ; V05 « Bitter Cry » sans script pour l'instant
+- Notes V05 et V06 tirées des scripts HS26 (numérotés VL IV et VL VI) ; V07–V09 tirées des scripts HS25 (numérotés VI à VIII), à vérifier avec les scripts HS26

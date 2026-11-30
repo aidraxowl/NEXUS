@@ -84,3 +84,20 @@ tags:
 > [!question]- 17. Vrai ou faux ? « Le coût marginal augmente parce que les rendements d'échelle sont décroissants. »
 > **Réponse :** Faux à court terme : le coût marginal augmente à cause du produit marginal décroissant d'un input variable, avec des facteurs fixes. Les rendements d'échelle concernent le long terme, quand tous les inputs varient.
 > **Concepts :** [[Fonction de production]], [[Rendements d'échelle]]
+
+## Test 2 (12.11.2026) : questions du test
+
+> [!info] Pas de corrigé distribué
+> Les réponses ci-dessous sont les miennes, à comparer avec le corrigé s'il arrive (🎓 à ajouter alors).
+
+> [!question]- 18. (MC, Test 2) Quand le coût marginal est égal au coût moyen total, la courbe de coût moyen est dans cette zone : a) en baisse ; b) en hausse ; c) à son maximum ; d) à son minimum.
+> **Réponse :** d). GK coupe DK à son minimum (optimum d'exploitation) : tant que GK < DK, le DK baisse ; dès que GK > DK, il monte.
+> **Concepts :** [[Courbes de coûts]]
+
+> [!question]- 19. (MC, Test 2) Quelle affirmation est juste ? a) Tous les coûts sont fixes à court terme. b) Tous les coûts sont variables à long terme. c) Tous les coûts sont fixes à long terme. d) Tous les coûts sont variables à court terme.
+> **Réponse :** b). Le long terme est justement la période où tous les inputs, donc tous les coûts, peuvent varier. À court terme, il y a des coûts fixes **et** variables.
+> **Concepts :** [[Courbes de coûts]], [[Rendements d'échelle|Court terme et long terme]]
+
+> [!question]- 20. (Test 2, Aufgabe 5) Sebastian produit 10 bateaux par an, vendus 25 000 CHF chacun. Matières premières : 150 000 CHF. Investissement total 400 000 CHF : 200 000 de fonds propres et 200 000 empruntés à 10 %. Alternative : travailler chez un concurrent pour 70 000 CHF par an et placer son argent à 10 %. Calculez a) la recette totale ; b) les coûts explicites ; c) les coûts d'opportunité totaux ; d) le profit comptable ; e) le profit économique ; f) est-ce rentable ?
+> **Réponse :** a) 10 × 25 000 = 250 000. b) Matières 150 000 + intérêts 200 000 × 10 % = 20 000 -> **170 000**. c) Coûts explicites 170 000 + coûts implicites (salaire perdu 70 000 + rendement perdu sur les fonds propres 200 000 × 10 % = 20 000, soit 90 000) -> **260 000**. d) 250 000 − 170 000 = **80 000**. e) 250 000 − 260 000 = **−10 000**. f) Non au sens économique : en travaillant chez le concurrent et en plaçant son argent, il gagnerait 90 000, soit 10 000 de plus que ses 80 000 de profit comptable. (Hypothèse : pas d'amortissement de l'investissement, l'énoncé n'en donne pas.)
+> **Concepts :** [[Profit économique et profit comptable]], [[Coût d'opportunité]]

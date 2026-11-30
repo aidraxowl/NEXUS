@@ -27,9 +27,12 @@ tags:
 | V05 | 19.10 | [[NB DC V05 - 20261019]] | [[UF DC V05]] | [[Responsabilité civile]], [[Conclusion du contrat]] |
 | V06 | 26.10 | [[NB DC V06 - 20261026]] | [[UF DC V06]] | [[Exécution du contrat et vente]] |
 | V07 | 02.11 | [[NB DC V07 - 20261102]] | [[UF DC V07]] | [[Inexécution des obligations]] |
+| V08 | 09.11 | [[NB DC V08 - 20261109]] | [[UF DC V08]] | [[Extinction et modalités des obligations]], [[Contrats spéciaux]] |
+| V09 | 16.11 | [[NB DC V09 - 20261116]] | [[UF DC V09]] | [[Extinction et modalités des obligations]], [[Contrats spéciaux]] |
+| V10 | 23.11 | [[NB DC V10 - 20261123]] | [[UF DC V10]] | [[Extinction et modalités des obligations]], [[Contrats spéciaux]] |
 
 ## ⚠️ Infos
-- Traitement repris séance par séance à partir des transcriptions (V01 à V07 faites).
+- Traitement repris séance par séance à partir des transcriptions (V01 à V10 faites).
 
 ## Chapitres
 1. [[Sources du droit et organisation de l'État]]
@@ -38,3 +41,5 @@ tags:
 4. [[Conclusion du contrat]]
 5. [[Exécution du contrat et vente]]
 6. [[Inexécution des obligations]]
+7. [[Extinction et modalités des obligations]]
+8. [[Contrats spéciaux]]

@@ -17,6 +17,7 @@ tags:
 ^essentiel
 
 ## Explication
+- **Racines anglaises** (V09) : voir [[Sportisation]] (running footmen, patronized sport, record dès les années 1880).
 - **Mot moderne** : lat. *deportare*, moyen français *se desporter* = se distraire. Au XVIIe/XVIIIe, les *sports* sont les loisirs des gentlemen anglais (chasse surtout), opposés aux *games* populaires. Le mot renvoie à ceux qui peuvent se permettre de ne pas travailler.
 - **Définition étroite** : Guttmann, *From Ritual to Record*
 
@@ -55,9 +56,9 @@ tags:
 | [[Agon]] | La compétition grecque, liée au culte | Y voir le sport moderne : il manque la Weltlichkeit et le record |
 
 ## Liens
-- **Thème :** [[Sport dans l'Antiquité]], [[Jeux olympiques modernes]], [[Turnen et politique du sport en Suisse]]
-- **Proche de :** [[Origines du sport]], [[Agon]], [[Olympisme]]
-- **U-Fragen :** [[UF Sport V01]], [[UF Sport V03]]
+- **Thème :** [[Sport dans l'Antiquité]], [[Jeux olympiques modernes]], [[Turnen et politique du sport en Suisse]], [[Mouvement sportif]]
+- **Proche de :** [[Origines du sport]], [[Agon]], [[Olympisme]], [[Sportisation]], [[Fair-play]]
+- **U-Fragen :** [[UF Sport V01]], [[UF Sport V03]], [[UF Sport V09]]
 
 ## Questions de compréhension
 > [!question]- Le saut des Watussi est-il du sport ?
@@ -67,4 +68,4 @@ tags:
 > Ils lui reprochaient l'unilatéralité, la spécialisation et le culte de la performance et du record, au lieu d'une éducation globale et morale. Ils reconnaissaient pourtant l'énergie et la discipline des sportifs.
 
 ## Sources
-- [[NB Sport V01 - 20260917]] · [[NB Sport V03 - 20261008]] · Script p. 8–11, 24
+- [[NB Sport V01 - 20260917]] · [[NB Sport V03 - 20261008]] · [[NB Sport V09 - 20261126]] · Script p. 8–11, 24, 113–114

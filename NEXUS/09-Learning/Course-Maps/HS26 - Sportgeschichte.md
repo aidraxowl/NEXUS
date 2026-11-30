@@ -53,6 +53,9 @@ mindmap
       Dopage
       Procès Ewald-Höppner
     Mouvement sportif
+      Sportisation
+      Fair-play
+      Football moderne
 ```
 
 ## Objectifs (Lernziele)
@@ -74,7 +77,7 @@ mindmap
 | V06 | 05.11 | Sotchi 2014, Paris 2024, femmes aux JO (Switzer) | [[NB Sport V06 - 20261105]] | [[UF Sport V06]] | [[Jeux olympiques contemporains]] |
 | V07 | 12.11 | Turnen de Jahn, Magglingen, obligatoire scolaire (Anker) | [[NB Sport V07 - 20261112]] | [[UF Sport V07]] | [[Turnen et politique du sport en Suisse]] |
 | V08 | 19.11 | Sport en RDA (fête socialiste, Heidi/Andreas Krieger) | [[NB Sport V08 - 20261119]] | [[UF Sport V08]] | [[Sport en RDA]] |
-| V09 | 26.11 | Sports anglais, débuts du football (boxe, basket) |  |  |  |
+| V09 | 26.11 | Sports anglais, débuts du football (boxe, basket) | [[NB Sport V09 - 20261126]] | [[UF Sport V09]] | [[Mouvement sportif]] |
 | V10 | 03.12 | Football au XXe s., football féminin (Wunder von Bern, Madeleine Boll) |  |  |  |
 | V11 | 10.12 | Sports d'hiver en Suisse (Leif Berg, Snurfer), Repetitorium |  |  |  |
 | — | 17.12 | Examen écrit |  |  |  |
@@ -85,7 +88,7 @@ mindmap
 3. [[Jeux olympiques contemporains]] · V05–V06 (ch. 3.4–3.8)
 4. [[Turnen et politique du sport en Suisse]] · V07 (ch. 4.1–4.4)
 5. [[Sport en RDA]] · V08 (ch. 4.5)
-6. Le mouvement sportif · V09–V11 (ch. 5)
+6. [[Mouvement sportif]] · V09–V11 (ch. 5)
 
 ## ⚠️ Infos examen
 - Les 5 dates à connaître : 776 av. J.-C., 394, 1874, 1896, 1972 (apprendre « de droite à gauche » : événement → date)

@@ -8,7 +8,7 @@ tags:
   - cours/milsoz
 ---
 > [!abstract] L'essentiel
-> (à rédiger : ta synthèse du thème en 4 à 6 phrases)
+> La sociologie militaire étudie le rapport entre la société, l'État et l'armée, le militaire comme métier et comme organisation, et les formes de la violence organisée. Le cours définit le militaire avec Weber : un instrument de pouvoir qui détient le monopole de la violence et protège surtout vers l'extérieur. La discipline naît de besoins pratiques, aux États-Unis en 1941, en Suisse dans les années 1970-1980, et travaille à trois niveaux : macro, méso et micro. La matrice de Haltiner et Szvircsev Tresch situe l'armée selon la sympathie dont elle jouit et la menace perçue ; en Suisse, l'armée est acceptée, mais ses achats sont disputés. Les classiques relient régime et armée : la tradition libérale tend vers l'armée de métier, la tradition républicaine vers la milice et l'obligation de servir.
 
 ^essentiel
 

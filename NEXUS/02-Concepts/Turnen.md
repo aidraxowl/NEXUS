@@ -33,6 +33,11 @@ tags:
 - Les fêtes fédérales mêlent agrès, sports nationaux (lutte suisse, lever de pierre, Hornussen), discours politiques et pratique de la démocratie : le Turnen contribue au sentiment national et à la création de l'État fédéral de 1848.
 - Croissance (ETV) : 1 200 membres en 1860, 184 000 en 1945. Activité masculine pendant plus de cent ans, pilier du patriotisme et de la volonté de défense jusqu'à la guerre froide.
 
+**Le sport rival vers 1900 (LZ 2 du ch. 5)**
+- Critiques des Turner contre le sport : commercialisation, spécialisation, presse sportive, compétitions pour écoliers, excès de la civilisation moderne, dangers pour la santé et la morale (*Schweizerische Turnzeitung* 1912 : 11 morts en une saison de football américain).
+- Critique inverse (*Zeitschrift für Sport und Touristik*, 1912) : le Turnen scolaire est un drill de masse où neuf élèves sur dix attendent ; les médecins y voient une cause de myopie et de mauvaises postures.
+- Tension forte en Suisse d'env. 1910 à 1935 ; hearings de la commission fédérale de gymnastique (ETK, 1916–1920) ; compromis : Turnschule de 1927 et diplôme fédéral de maître de gymnastique et de sport à l'ETH (1936). Voir [[Mouvement sportif]].
+
 **Clarifier les termes** (ch. 4.4, script p. 91)
 | Terme | Sens |
 |---|---|
@@ -63,10 +68,10 @@ tags:
 | Turnsperre | 1820–1842 | Attentat en 1819, interdiction ensuite |
 
 ## Liens
-- **Thème :** [[Turnen et politique du sport en Suisse]]
+- **Thème :** [[Turnen et politique du sport en Suisse]], [[Mouvement sportif]]
 - **Proche de :** [[Sport]], [[Obligatoire du sport scolaire]], [[Éducation physique des Lumières]]
 - **Penseur :** [[Friedrich Ludwig Jahn]], [[Adolf Spiess]]
-- **U-Fragen :** [[UF Sport V07]]
+- **U-Fragen :** [[UF Sport V07]], [[UF Sport V09]]
 
 ## Questions de compréhension
 > [!question]- Image : le Turnen de Jahn vers 1810 (Hasenheide). Interprétez.

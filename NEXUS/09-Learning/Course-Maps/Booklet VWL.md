@@ -62,3 +62,21 @@ tags:
 ## 9. Interventions sur les marchés
 
 ![[Interventions sur les marchés]]
+
+---
+
+## 10. Monopole et pouvoir de marché
+
+![[Monopole et pouvoir de marché]]
+
+---
+
+## 11. Concurrence monopolistique et oligopole
+
+![[Concurrence monopolistique et oligopole]]
+
+---
+
+## 12. Théorie des jeux
+
+![[Théorie des jeux]]

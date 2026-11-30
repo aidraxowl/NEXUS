@@ -78,3 +78,12 @@ tags:
 > [!question]- 15. (Test 1, Aufgabe 6) Quel bien de chaque paire a l'élasticité-prix la plus élevée ? Justifiez. a) cigarettes – week-end en Engadine ; b) aspirine – médicament contre le sida ; c) pommes de terre – steak ; d) montre de luxe – Swatch.
 > **Réponse :** (le corrigé ne donne pas de solution) a) week-end : bien de luxe, nombreux substituts, alors que les cigarettes créent une dépendance. b) aspirine : substituts (autres antidouleurs), alors que le médicament vital n'en a pas. c) steak : plutôt bien de luxe, substituts (autres viandes), part du budget plus grande. d) montre de luxe : bien de luxe et part du revenu élevée ; on peut toutefois discuter d'une clientèle peu sensible au prix (effet de prestige) : le dire dans la réponse.
 > **Concepts :** [[Élasticité|Élasticité-prix de la demande]]
+
+## Test 2 (12.11.2026) : questions du test
+
+> [!info] Pas de corrigé distribué
+> Les réponses ci-dessous sont les miennes, à comparer avec le corrigé s'il arrive (🎓 à ajouter alors).
+
+> [!question]- 16. (Test 2, Aufgabe 2) L'élasticité-prix de la demande pour une tasse de café dans un bar connu du centre-ville, fréquenté par des gens d'affaires, est estimée à −1,2. Le gérant veut augmenter ses recettes. Quelle stratégie recommandez-vous, et quels facteurs prenez-vous en compte ?
+> **Réponse :** |ε| = 1,2 > 1 : demande élastique. Une **baisse** de prix augmente la quantité plus que proportionnellement, donc la recette totale (une hausse la ferait baisser). Facteurs à nommer : 1) l'élasticité est proche de 1, le gain de recette sera modeste ; 2) recette ≠ profit : plus de tasses signifie plus de coûts (café, personnel), il faut vérifier que le prix reste au-dessus du coût marginal ; 3) l'estimation vaut autour du prix actuel et peut changer pour une grosse baisse ; 4) substituts proches (autres bars du centre) et clientèle d'affaires, peu sensible au prix, qui pourrait rendre l'estimation trop haute ; 5) capacité du bar aux heures de pointe ; 6) ventes complémentaires (croissants). Variante : baisse ciblée aux heures creuses (discrimination par les prix).
+> **Concepts :** [[Élasticité|Élasticité-prix de la demande]], [[Discrimination par les prix]]

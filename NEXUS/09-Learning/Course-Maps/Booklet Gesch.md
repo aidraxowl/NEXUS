@@ -29,24 +29,30 @@ tags:
 
 ---
 
-## 4. Pauvreté, prison et police en Grande-Bretagne
+## 4. Urbanisation et misère sociale en Grande-Bretagne
+
+![[Urbanisation et misère sociale en Grande-Bretagne]]
+
+---
+
+## 5. Pauvreté, prison et police en Grande-Bretagne
 
 ![[Pauvreté, prison et police en Grande-Bretagne]]
 
 ---
 
-## 5. Empire et société britannique
+## 6. Empire et société britannique
 
 ![[Empire et société britannique]]
 
 ---
 
-## 6. Genre et sexualité dans la Grande-Bretagne victorienne
+## 7. Genre et sexualité dans la Grande-Bretagne victorienne
 
 ![[Genre et sexualité dans la Grande-Bretagne victorienne]]
 
 ---
 
-## 7. Classes et culture de masse en Grande-Bretagne
+## 8. Classes et culture de masse en Grande-Bretagne
 
 ![[Classes et culture de masse en Grande-Bretagne]]

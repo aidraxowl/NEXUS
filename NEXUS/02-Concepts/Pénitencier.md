@@ -18,7 +18,7 @@ tags:
 ^essentiel
 
 ## Explication
-Au XVIIIe siècle, la prison n'est pas la peine principale : on pend, on fouette, on marque au fer, on déporte. Les gaols sont de petits lieux de garde sans règles communes, sans travail, sans séparation des sexes et sans personnel formé. Deux chocs changent la donne vers 1770/80 : la perte de la colonie pénale américaine et la hausse de la criminalité.
+Au XVIIIe siècle, la prison n'est pas la peine principale : on pend, on fouette, on marque au fer, on déporte. Les gaols sont de petits lieux de garde sans règles communes, sans travail, sans séparation des sexes et sans personnel formé ; ils ont aussi une orientation commerciale (ajout : les geôliers se font payer par les détenus). Deux chocs changent la donne vers 1770/80 : la perte de la colonie pénale américaine et la hausse de la criminalité.
 
 John Howard visite les prisons d'Europe et publie *The State of the Prisons* (1777). Pour lui, les gaols tuent les détenus ou les corrompent. Il propose un système fondé sur la réforme du détenu plutôt que sur la répression. Elizabeth Fry applique ces idées dans les prisons de femmes. Le [[Panoptique]] de [[Jeremy Bentham]] donne à la réforme une forme « scientifique ».
 

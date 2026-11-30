@@ -90,3 +90,12 @@ tags:
 > [!question]- 18. Vrai ou faux ? « Un plafond de loyer aide toujours les locataires. »
 > **Réponse :** Faux. Les locataires qui ont un logement paient moins, mais l'offre de logements recule : d'autres ne trouvent rien et le logement est rationné (listes d'attente, relations). Le surplus total baisse.
 > **Concepts :** [[Contrôle des prix]], [[Perte sèche]]
+
+## Test 2 (12.11.2026) : questions du test
+
+> [!info] Pas de corrigé distribué
+> Les réponses ci-dessous sont les miennes, à comparer avec le corrigé s'il arrive (🎓 à ajouter alors).
+
+> [!question]- 19. (Test 2, Aufgabe 4) Expliquez pourquoi un marché noir apparaît souvent pour les billets de concerts et d'événements sportifs, avec un prix pour les consommateurs souvent bien plus élevé que le prix d'équilibre.
+> **Réponse :** L'offre de places est fixe (offre parfaitement inélastique) et l'organisateur vend souvent **sous** le prix d'équilibre (image, équité envers les fans, salle pleine) : c'est comme un prix plafond bindend. Demande > offre -> pénurie et rationnement hors prix (files, tirage au sort, vente en quelques minutes). Ceux qui obtiennent un billet, ou des revendeurs qui en achètent beaucoup, le revendent aux acheteurs à forte disposition à payer. Le prix au noir peut dépasser le prix d'équilibre du marché entier : seule une petite partie des billets y est revendue, face aux acheteurs qui tiennent le plus à venir ; s'y ajoutent une prime de risque (illégalité, faux billets) et le pouvoir de marché de revendeurs qui contrôlent beaucoup de billets.
+> **Concepts :** [[Contrôle des prix]], [[Élasticité|Élasticité-prix de l'offre]]

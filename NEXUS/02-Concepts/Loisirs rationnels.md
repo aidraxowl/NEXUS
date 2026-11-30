@@ -51,7 +51,7 @@ Ajout : le terme « sportization » est surtout associé à Norbert Elias ; le s
 
 ## Liens
 - **Thème :** [[Classes et culture de masse en Grande-Bretagne]]
-- **Proche de :** [[Aristocratie ouvrière]], [[Sport]], [[Amateurisme]], [[Culture populaire impériale]]
+- **Proche de :** [[Aristocratie ouvrière]], [[Sport]], [[Amateurisme]], [[Culture populaire impériale]], [[Football moderne]] (Sportgeschichte), [[Fair-play]]
 - **U-Fragen :** [[UF Gesch V09]]
 
 ## Questions de compréhension

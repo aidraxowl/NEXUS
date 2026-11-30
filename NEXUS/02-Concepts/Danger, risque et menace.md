@@ -34,6 +34,7 @@ Deux questions suffisent pour classer : quelqu'un a-t-il décidé ? Si oui, voul
 | [[Concept élargi de sécurité]] | Sa « Gefahrendimension » regroupe menace, vulnérabilité et risque | Gefahr n'y a pas le sens étroit du BABS |
 
 ## Liens
+- **Thème :** [[Liberté et sécurité]]
 - **Proche de :** [[Concept élargi de sécurité]]
 - **U-Fragen :** [[UF MilSoz V08]]
 

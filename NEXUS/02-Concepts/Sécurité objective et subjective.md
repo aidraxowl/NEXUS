@@ -35,6 +35,7 @@ Pour la question ouverte « qu'est-ce que la sécurité ? », Ferst (2019) relè
 | [[Danger, risque et menace]] | Classe l'origine de l'incertitude | Ne dit rien du ressenti |
 
 ## Liens
+- **Thème :** [[Liberté et sécurité]]
 - **Proche de :** [[Concept élargi de sécurité]]
 - **Cas :** [[Opinion suisse sur la sécurité depuis 2022]]
 - **U-Fragen :** [[UF MilSoz V08]]

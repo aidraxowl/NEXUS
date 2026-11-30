@@ -30,7 +30,7 @@ Au XVIIIe siècle, la GB n'a pas de police organisée : chaque paroisse a ses wa
 
 La structure reproduit la société de classes : des « Gentleman » Commissioners commandent des agents issus de la working class.
 
-Trois méthodes dominent : la **prévention** (présence dans la rue, intimidation des ivrognes et des sans-abri), le **targeting** des « criminal areas » (souvent quartiers d'immigrés ou de prostitution) et le **crowd control**. Le bilan est mitigé. La criminalité baisse probablement un peu, mais on compte encore 12 000 agressions contre des policiers en 1895, le métier est mal payé, les démissions sont massives et une culture masculine rude s'installe.
+Trois méthodes dominent : la **prévention** (présence dans la rue, intimidation des ivrognes et des sans-abri), le **targeting** des « criminal areas » (souvent quartiers d'immigrés ou de prostitution ; surveillance des « ticket of leave men », condamnés libérés sous condition) et le **crowd control**. Le bilan est mitigé. La criminalité baisse probablement un peu, mais on compte encore 12 000 agressions contre des policiers en 1895, le métier est mal payé, les démissions sont massives et une culture masculine rude s'installe.
 
 ## Exemples
 - **Militaire :** Le crowd control policier remplace l'armée face aux foules ; Peterloo (1819) montre ce que coûtait l'emploi de la troupe (voir [[Massacre de Peterloo]]).

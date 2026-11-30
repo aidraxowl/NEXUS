@@ -39,6 +39,8 @@ Formule pour des courbes linéaires : perte sèche = ½ × *t* × ΔQ.
 
 **Au-delà des taxes.** Toute intervention qui éloigne la quantité de l'équilibre concurrentiel crée une perte sèche : prix plafond ou plancher bindend ([[Contrôle des prix]]), mais aussi [[Subvention]], qui pousse à produire **trop** (unités dont le coût dépasse la valeur pour l'acheteur).
 
+**Perte sèche du monopole (V10).** Le [[Monopole]] produit là où GE = GK et vend au prix lu sur la demande, au-dessus du coût marginal. Les unités entre la quantité de monopole et la quantité où la demande coupe GK ne sont pas produites, alors que leur valeur dépasse leur coût : c'est le même triangle qu'avec une taxe. Selon le cours, la différence est la destination de l'écart de prix : l'État avec la taxe, le propriétaire du monopole avec le monopole. Le profit du monopole est un transfert, pas une perte. La [[Discrimination par les prix]] parfaite supprime ce triangle. La [[Concurrence monopolistique]] crée aussi une perte sèche, puisque P > GK.
+
 ## Exemples
 - **Militaire :** imposer fortement l'indemnité d'un engagement volontaire supplémentaire (cours, service long) : si l'offre de ces volontaires est élastique, beaucoup renoncent, et des engagements utiles aux deux parties disparaissent. La perte sèche est grande.
 - **Civil :** une taxe sur le sel de cuisine (demande très inélastique) rapporte sans presque réduire la consommation : faible perte sèche. Une taxe sur un bien de luxe facilement substituable fait chuter les achats : forte perte sèche.
@@ -59,12 +61,13 @@ Formule pour des courbes linéaires : perte sèche = ½ × *t* × ΔQ.
 | Perte de SC + SP | inclut les recettes transférées à l'État | « perte sèche = baisse du SC + baisse du SP » (ici 9 au lieu de 1) |
 | [[Incidence fiscale]] | dit **qui** paie, pas combien est perdu | croire que la répartition change la taille de la perte |
 | [[Efficacité allocative]] | la perte sèche est l'écart au surplus total maximal | parler de perte sèche sans intervention ni défaillance |
+| Profit de monopole | rectangle (P − DK) × Q : transfert des consommateurs vers le monopoleur | confondre ce rectangle avec la perte sèche du monopole |
 
 ## Liens
-- **Thème :** [[Interventions sur les marchés]]
+- **Thème :** [[Interventions sur les marchés]], [[Monopole et pouvoir de marché]]
 - **Proche de :** [[Surplus du consommateur et du producteur]], [[Efficacité allocative]], [[Élasticité]], [[Incidence fiscale]]
 - **Thème lié :** [[Efficacité des marchés]]
-- **U-Fragen :** [[UF VWL V09]]
+- **U-Fragen :** [[UF VWL V09]], [[UF VWL V10]]
 
 ## Questions de compréhension
 > [!question]- Pourquoi les recettes fiscales ne compensent-elles pas la perte de surplus des acheteurs et des vendeurs ?
@@ -77,6 +80,6 @@ Formule pour des courbes linéaires : perte sèche = ½ × *t* × ΔQ.
 > Ceux dont l'offre et la demande sont peu élastiques : la quantité réagit peu, donc peu d'échanges disparaissent.
 
 ## Sources
-- Notes brutes : [[NB VWL V09 - 20261112]]
-- Mankiw/Taylor, *Grundzüge der VWL*, 9e éd., chap. 8
+- Notes brutes : [[NB VWL V09 - 20261112]], [[NB VWL V10 - 20261119]]
+- Mankiw/Taylor, *Grundzüge der VWL*, 9e éd., chap. 8 et 11
 - Mankiw, *Principles of Economics*, 9e éd. (angl.), chap. 8, « The Costs of Taxation » (ajouts signalés)

@@ -36,6 +36,7 @@ Toute restriction doit passer l'art. 36 Cst. : base légale, intérêt public, p
 | « Absence de contraintes » | Rangée sous la positive par la slide 22 | Classiquement négative (ajout : Isaiah Berlin, 1958) ; à vérifier dans Ferst 2019 |
 
 ## Liens
+- **Thème :** [[Liberté et sécurité]]
 - **Proche de :** [[État de droit]] · [[Libéralisme]]
 - **Cas :** [[Opinion suisse sur la sécurité depuis 2022]]
 - **U-Fragen :** [[UF MilSoz V08]]

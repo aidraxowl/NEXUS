@@ -42,6 +42,7 @@ Sondage annuel auprès des votants. En 2026 : n = 2089 (958 par téléphone, 113
 - Limite (ajout) : le sondage décrit une évolution sans isoler l'effet de la guerre, et le mode d'enquête change en 2025.
 
 ## Liens
+- **Thème :** [[Liberté et sécurité]]
 - **Cas similaires :** [[Démographie et alimentation de l'armée de milice]] · [[Génération Z et organisation militaire]]
 
 ## Questions de compréhension

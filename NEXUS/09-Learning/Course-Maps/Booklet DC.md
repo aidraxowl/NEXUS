@@ -44,3 +44,15 @@ tags:
 ## 6. Inexécution des obligations
 
 ![[Inexécution des obligations]]
+
+---
+
+## 7. Extinction et modalités des obligations
+
+![[Extinction et modalités des obligations]]
+
+---
+
+## 8. Contrats spéciaux
+
+![[Contrats spéciaux]]

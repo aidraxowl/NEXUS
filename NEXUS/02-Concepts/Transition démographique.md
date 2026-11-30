@@ -14,6 +14,7 @@ aliases:
 tags:
   - type/concept
   - cours/milsoz
+  - cours/gesch
 ---
 
 > [!abstract] L'essentiel
@@ -81,9 +82,10 @@ tags:
 | Population étrangère (stock) | Part à un moment | ≠ solde migratoire (flux) ; ≠ « issu de la migration » (inclut les naturalisés) |
 
 ## Liens
-- **Thème :** [[Changement démographique]]
+- **Thème :** [[Changement démographique]], [[Urbanisation et misère sociale en Grande-Bretagne]]
 - **Proche de :** [[Changement de valeurs]] · [[Génération]] · [[Changement social]]
 - **Cas :** [[Démographie et alimentation de l'armée de milice]]
+- **Histoire (Geschichte V05) :** la GB du XIXe siècle est en phase 2 puis 3 : la mortalité baisse grâce à la [[Santé publique]], la population d'Angleterre et du pays de Galles passe de 8,9 millions (1801) à 32,7 (1901). Malthus n'avait pas prévu la baisse ultérieure de la natalité (voir [[Thomas Malthus]], [[Urbanisation]]).
 - **U-Fragen :** [[UF MilSoz V03]]
 
 ## Questions de compréhension
@@ -100,4 +102,4 @@ tags:
 > Principal moteur de la croissance depuis les années 2000 ; elle rajeunit la population active (pic vers 25–30 ans) et freine le vieillissement sans l'arrêter.
 
 ## Sources
-- [[NB MilSoz V03 - 20261005]]
+- [[NB MilSoz V03 - 20261005]] · [[NB Gesch V05 - 20261028]]

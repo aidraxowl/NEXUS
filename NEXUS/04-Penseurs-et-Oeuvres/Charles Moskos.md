@@ -6,6 +6,7 @@ aliases:
 tags:
   - type/penseur
   - cours/lead
+  - cours/milsoz
 dates: "1934–2008"
 ---
 
@@ -23,6 +24,7 @@ dates: "1934–2008"
 
 ## Idées clés
 - [[Modèle institution-occupation]] : deux types de légitimité du métier militaire, valeurs ou marché.
+- Avec Janowitz, thèse de la convergence (MilSoz V11) : l'armée garde des particularités, mais elles s'effacent avec le changement technique et social ([[Thèses sur la singularité du militaire]]).
 - Plus tard, le « postmodern military » (avec Williams et Segal, 2000) : armées de l'après-guerre froide aux missions élargies (complément, hors support), proche de l'[[Identité du soldat|identité hybride]].
 
 ## Œuvres principales
@@ -39,7 +41,7 @@ dates: "1934–2008"
 - Thèse du changement non démontrée : un seul facteur, la fin de la conscription (Leonhard et Biehl, 2012).
 
 ## Liens
-- **Thème :** [[Transformation de l'identité du soldat]]
+- **Thème :** [[Transformation de l'identité du soldat]] · [[Militaire, cas particulier ou organisation ordinaire]]
 - **Proche de :** [[Max Weber]] (types idéaux)
 
 ## Questions de compréhension

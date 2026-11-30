@@ -30,8 +30,9 @@ Le concept évolue dans le temps : dimension politique jusqu'au XVIIIe siècle, 
 - **Civil :** La cybersécurité d'un hôpital protège des individus, pas seulement l'État.
 
 ## Liens
-- **Proche de :** [[Danger, risque et menace]] · [[Sécurité objective et subjective]]
-- **U-Fragen :** [[UF MilSoz V08]]
+- **Thème :** [[Liberté et sécurité]] · [[Armée et police]]
+- **Proche de :** [[Danger, risque et menace]] · [[Sécurité objective et subjective]] · [[Constabularisation]]
+- **U-Fragen :** [[UF MilSoz V08]] · [[UF MilSoz V12]]
 
 ## Questions de compréhension
 > [!question]- Passez d'un exemple classique à un exemple élargi sur la dimension « référence ».

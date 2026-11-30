@@ -26,6 +26,8 @@ tags:
 
 Le monopole est le cœur de la [[Domination]] étatique. Là où il s'effrite, on parle de « failed states ». Il fonde aussi la définition du militaire dans le cours : l'armée détient le monopole et symbolise la souveraineté nationale (Szvircsev Tresch 2005). En science politique, il fait partie de la souveraineté interne de l'[[État territorial souverain]].
 
+Comme gestionnaire du monopole, l'armée pose quatre questions à la société (V11) : qui doit en faire partie (intégration, représentation), combien de ressources lui donner (allocation), combien d'autonomie lui laisser (délégation), comment la soumettre au pouvoir politique (subordination). Armée et police incarnent toutes deux le monopole, l'une vers l'extérieur, l'autre vers l'intérieur ([[Différences entre armée et police]], V12).
+
 ## Exemples
 - **Militaire :** un groupe armé qui contrôle une région conteste le monopole ; l'armée intervient pour le rétablir.
 - **Civil :** interdiction du port d'arme sans autorisation, monopole de la police pour l'usage de la contrainte.
@@ -37,10 +39,10 @@ Le monopole est le cœur de la [[Domination]] étatique. Là où il s'effrite, o
 | [[Violence]] | Le monopole ne supprime pas la violence, il la concentre | D'où les modèles pessimiste et ambivalent ([[Civilisation et violence]]) |
 
 ## Liens
-- **Thème :** [[Pouvoir, domination et violence]]
+- **Thème :** [[Pouvoir, domination et violence]] · [[Militaire, cas particulier ou organisation ordinaire]] · [[Armée et police]]
 - **Proche de :** [[Domination]] · [[Sociologie militaire]] · [[État territorial souverain]]
 - **Penseur :** [[Max Weber]] · [[Thomas Hobbes]]
-- **U-Fragen :** [[UF MilSoz V10]]
+- **U-Fragen :** [[UF MilSoz V10]] · [[UF MilSoz V11]] · [[UF MilSoz V12]]
 
 ## Questions de compréhension
 > [!question]- Comparez les deux formes d'ordre de la violence.

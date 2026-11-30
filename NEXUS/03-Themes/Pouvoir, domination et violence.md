@@ -8,7 +8,7 @@ tags:
   - cours/milsoz
 ---
 > [!abstract] L'essentiel
-> (à rédiger : ta synthèse du thème en 4 à 6 phrases)
+> Pour Weber, le pouvoir est la chance d'imposer sa volonté même contre une résistance ; il naît de ressources rares et rend le comportement des autres prévisible. Popitz décrit comment il se forme par l'organisation, à partir de quatre racines, et comment il se fige en quatre stades jusqu'à la domination. La domination est un pouvoir reconnu, légitimé par la tradition, la légalité ou le charisme, et elle devient État grâce à la bureaucratie. La violence est le moyen ultime du pouvoir : l'État moderne la concentre dans un monopole, police vers l'intérieur et armée vers l'extérieur. Quatre modèles débattent de l'effet de la civilisation sur la violence, de l'optimisme de Hobbes et Elias au scepticisme de Sofsky.
 
 ^essentiel
 

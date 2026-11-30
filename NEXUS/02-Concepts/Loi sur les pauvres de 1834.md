@@ -20,7 +20,7 @@ tags:
 ^essentiel
 
 ## Explication
-Depuis une loi du XVIe siècle, ce sont les paroisses qui financent l'assistance. Entre 1795 et 1830, les guerres et l'industrialisation font exploser le nombre de « paupers » et le coût de l'aide est multiplié par quatre. Les économistes politiques y voient une confirmation de leur théorie : la pauvreté est un état naturel et même un moteur de l'économie, et l'aide publique dérègle l'« harmonie naturelle ». Malthus résume l'argument : les Poor Laws « create the poor they maintain ».
+Depuis une loi du XVIe siècle, ce sont les paroisses qui financent l'assistance. Entre 1795 et 1830, les guerres et l'industrialisation font exploser le nombre de « paupers » et le coût de l'aide est multiplié par quatre. Les économistes politiques y voient une confirmation de leur théorie : la pauvreté est un état naturel et même un moteur de l'économie, et l'aide publique dérègle l'« harmonie naturelle ». [[Thomas Malthus]] résume l'argument : les Poor Laws « create the poor they maintain ».
 
 [[Edmund Burke]] fournit la distinction de base. La **poverty** consiste à devoir travailler de ses mains pour vivre ; le **pauperism** consiste à dépendre des aumônes. Patrick Colquhoun ajoute la notion de « vicious poverty » : une indigence entretenue par la paresse et qui mène au délit.
 
@@ -34,7 +34,7 @@ Edwin Chadwick, disciple de [[Jeremy Bentham]], conçoit la réforme de 1834. El
 
 Le workhouse doit inculquer travail, hygiène et sobriété. Son architecture vise la dissuasion par la ségrégation.
 
-Dans les années 1890, ce modèle vacille. Les enquêtes des sociologues urbains montrent que la pauvreté a des causes structurelles. On passe d'une vision **atomiste** de la société (chacun responsable de son sort) à une vision **organiciste** (la société comme un corps dont la pauvreté est une maladie). La Royal Commission on the Poor Laws (1905–09) oppose les partisans de la dissuasion à ceux, comme Sidney et Beatrice Webb, qui veulent que l'État soigne cette « social disease ». La pauvreté commence à être décriminalisée.
+Dans les années 1890, ce modèle vacille. Les enquêtes des sociologues urbains, comme celle de Charles Booth ([[Enquête sociale]]), montrent que la pauvreté a des causes structurelles. On passe d'une vision **atomiste** de la société (chacun responsable de son sort) à une vision **organiciste** (la société comme un corps dont la pauvreté est une maladie). La Royal Commission on the Poor Laws (1905–09) oppose les partisans de la dissuasion à ceux, comme Sidney et Beatrice Webb, qui veulent que l'État soigne cette « social disease ». La pauvreté commence à être décriminalisée.
 
 ## Exemples
 - **Civil :** Workhouse d'Abingdon (plan fondé sur la ségrégation), Rollesby Workhouse, salle à manger d'un workhouse du nord de Londres vers 1890.
@@ -58,7 +58,8 @@ Dans les années 1890, ce modèle vacille. Les enquêtes des sociologues urbains
 ## Liens
 - **Thème :** [[Pauvreté, prison et police en Grande-Bretagne]]
 - **Proche de :** [[Société disciplinaire]], [[Panoptique]], [[Libéralisme]], [[Utilitarisme]]
-- **Penseur :** [[Edmund Burke]], [[Jeremy Bentham]]
+- **Penseur :** [[Edmund Burke]], [[Jeremy Bentham]], [[Thomas Malthus]]
+- **Voir aussi :** [[Enquête sociale]], [[Urbanisation et misère sociale en Grande-Bretagne]]
 - **U-Fragen :** [[UF Gesch V06]]
 
 ## Questions de compréhension

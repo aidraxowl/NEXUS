@@ -26,8 +26,10 @@ tags:
 4. [[Conclusion du contrat]]
 5. [[Exécution du contrat et vente]]
 6. [[Inexécution des obligations]]
+7. [[Extinction et modalités des obligations]]
+8. [[Contrats spéciaux]]
 
-**U-Fragen :** [[UF DC V01|V01]] · [[UF DC V02|V02]] · [[UF DC V03|V03]] · [[UF DC V04|V04]] · [[UF DC V05|V05]] · [[UF DC V06|V06]] · [[UF DC V07|V07]]
+**U-Fragen :** [[UF DC V01|V01]] · [[UF DC V02|V02]] · [[UF DC V03|V03]] · [[UF DC V04|V04]] · [[UF DC V05|V05]] · [[UF DC V06|V06]] · [[UF DC V07|V07]] · [[UF DC V08|V08]] · [[UF DC V09|V09]] · [[UF DC V10|V10]]
 
 ## Politikwissenschaft I & II
 
