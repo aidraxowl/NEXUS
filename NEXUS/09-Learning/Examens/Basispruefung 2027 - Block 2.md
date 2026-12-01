@@ -63,8 +63,9 @@ tags:
 5. [[Influence et désinformation]]
 6. [[Influence interpersonnelle et négociation]]
 7. [[Personnalité et diagnostic]]
+8. [[Motivation militaire]]
 
-**U-Fragen :** [[UF MilPsy V02|V02]] · [[UF MilPsy V03|V03]] · [[UF MilPsy V04|V04]] · [[UF MilPsy V05|V05]] · [[UF MilPsy V06|V06]] · [[UF MilPsy V08|V08]] · [[UF MilPsy V09|V09]] · [[UF MilPsy V10|V10]] · [[UF MilPsy V11|V11]]
+**U-Fragen :** [[UF MilPsy V02|V02]] · [[UF MilPsy V03|V03]] · [[UF MilPsy V04|V04]] · [[UF MilPsy V05|V05]] · [[UF MilPsy V06|V06]] · [[UF MilPsy V08|V08]] · [[UF MilPsy V09|V09]] · [[UF MilPsy V10|V10]] · [[UF MilPsy V11|V11]] · [[UF MilPsy V12|V12]]
 
 ## Tout ce qui est tagué pour ce bloc
 

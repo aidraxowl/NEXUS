@@ -10,13 +10,13 @@ tags:
 ---
 
 > [!abstract] L'essentiel
-> Après 1948, les Jeux deviennent le théâtre de substitution de la guerre froide : le tableau des médailles mesure les systèmes, et les boycotts de 1976 à 1984 servent de sanctions. Dès 1984, la fin de l'amateurisme et l'argent de la télévision ouvrent la phase commerciale, qui rend le CIO riche mais dépendant. Beijing 2008 et 2022 puis Sotchi 2014 montrent un CIO qui exige des garanties écrites de sa Charte et se dit ensuite « seulement une organisation sportive » quand elles sont violées. La guerre contre l'Ukraine repose la question de 1936 et de 1980 : exclure ou garder tout le monde, au nom d'une neutralité politique qui tient surtout du mythe. En parallèle, les femmes, exclues en 1896, conquièrent discipline par discipline la quasi-parité atteinte en 2024.
+> Après 1948, les Jeux deviennent le théâtre de substitution de la guerre froide : le tableau des médailles mesure les systèmes, et les boycotts de 1976 à 1984 servent de sanctions. La fin de l'amateurisme (1981) et l'argent de la télévision ouvrent avec Los Angeles 1984 la phase commerciale, qui rend le CIO riche mais dépendant. Beijing 2008 et 2022 puis Sotchi 2014 montrent un CIO qui exige des garanties écrites de sa Charte et se dit ensuite « seulement une organisation sportive » quand elles sont violées. La guerre contre l'Ukraine repose la question de 1936 et de 1980 : exclure ou garder tout le monde, au nom d'une neutralité politique qui tient surtout du mythe. En parallèle, les femmes, exclues en 1896, conquièrent discipline par discipline la quasi-parité atteinte en 2024.
 
 ^essentiel
 
 
 ## La guerre froide sur le stade (phase 4)
-La [[Périodisation des Jeux olympiques]] fait commencer la phase 4 en 1952 (le script dit 1948). Londres 1948, Melbourne, Rome et Tokyo restent des Jeux de l'entente malgré la guerre froide. Ensuite, l'Est construit un sport d'État : la RDA gagne 409 médailles sur cinq Jeux d'été et dépasse la RFA dès Munich 1972 (voir [[Culture physique socialiste]]).
+La [[Périodisation des Jeux olympiques]] fait commencer la phase 4 en 1948 ; l'entrée de l'URSS à Helsinki en 1952 lui donne sa pleine dimension Est-Ouest. Londres 1948, Melbourne, Rome et Tokyo restent des Jeux de l'entente malgré la guerre froide. Ensuite, l'Est construit un sport d'État : la RDA gagne 409 médailles sur cinq Jeux d'été et dépasse la RFA dès Munich 1972 (voir [[Culture physique socialiste]]).
 
 Les Jeux deviennent aussi une tribune. À Mexico 1968, l'armée tire sur les étudiants à Tlatelolco avant l'ouverture, puis Tommie Smith et John Carlos lèvent le poing au podium et sont exclus. À Munich 1972, un commando palestinien prend en otage l'équipe israélienne ; tous les otages meurent, et Brundage décide que « the Games must go on ». Le [[Boycott olympique]] devient une arme : les pays africains en 1976, les États-Unis à Moscou en 1980, le bloc de l'Est à Los Angeles en 1984.
 
@@ -54,7 +54,7 @@ Depuis les années 1990, le CIO pousse lui-même à l'égalité : femmes dans to
 | ⚠️ Piège | 2 attributions (2001, 2015) | lien Putin-dopage non prouvé | attribué en 1931, avant Hitler |
 
 ### ⚠️ Pièges d'examen
-- Amateurisme aboli en **1981**, pros dès **1988**, Dream Team en **1992**.
+- Amateurisme aboli en **1981** (décision du CIO, seule date à retenir) ; 1984 = début de la phase 5, pas la fin de l'amateurisme ; pros admis dès **1988**, Dream Team en **1992**.
 - Montréal 1976 : boycott **africain** ; Moscou 1980 : **occidental** ; LA 1984 : **Est**.
 - Charte révisée à **Paris 1994**, sous Samaranch.
 - Premières femmes en **1900** ; athlétisme féminin en **1928** ; marathon féminin en **1984**.

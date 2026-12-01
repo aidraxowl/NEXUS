@@ -50,3 +50,9 @@ tags:
 ## 7. Personnalité et diagnostic
 
 ![[Personnalité et diagnostic]]
+
+---
+
+## 8. Motivation militaire
+
+![[Motivation militaire]]
