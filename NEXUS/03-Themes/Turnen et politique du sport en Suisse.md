@@ -34,7 +34,7 @@ L'[[Éducation physique des Lumières]] précède Jahn. Rousseau (*Émile*, 1762
 ## L'obligatoire et la politique fédérale du sport
 L'[[Obligatoire du sport scolaire]] naît en 1874 : l'armée est centralisée, et la Confédération oblige les cantons à préparer les garçons dès 10 ans au service militaire par le Turnen. Le premier manuel (1876) est un règlement militaire, sans jeux. L'application reste lacunaire : à la fin du siècle, à peine un tiers des écoles atteint le minimum de 60 heures.
 
-Après Berlin 1936, la Suisse fait de la condition physique une affaire de défense nationale. L'[[Instruction préparatoire]] (Vorunterricht) reçoit en 1942 une centrale à Magglingen, qui devient l'École fédérale de gymnastique et de sport en 1944. La loi de 1972 rend le sport obligatoire pour les filles, fixe trois leçons par semaine et remplace le Vorunterricht par Jeunesse+Sport. En 2010–2012, le Conseil fédéral veut laisser le nombre de leçons aux cantons ; le Parlement maintient les trois leçons dans la loi sur l'encouragement du sport (2012) ; l'ordonnance d'application du 23 mai 2012 en fixe les modalités.
+Après Berlin 1936, la Suisse fait de la condition physique une affaire de défense nationale. L'[[Instruction préparatoire]] (Vorunterricht) reçoit en 1942 une centrale à Magglingen, qui devient l'École fédérale de gymnastique et de sport en 1944. La loi de 1972 rend le sport obligatoire pour les filles, fixe trois leçons par semaine et remplace le Vorunterricht par Jeunesse+Sport. En 2010–2012, le Conseil fédéral veut laisser le nombre de leçons aux cantons ; le Parlement maintient les trois leçons, inscrites dans l'ordonnance de 2012.
 
 ---
 
@@ -50,8 +50,8 @@ Après Berlin 1936, la Suisse fait de la condition physique une affaire de défe
 
 ### ⚠️ Pièges d'examen
 - Dates : **1874** (obligatoire garçons) et **1972** (3 leçons garçons et filles, J+S).
-- Magglingen : EZV **1942**, ETS **1944** ; Begriffe VU (Vorunterricht, instruction préparatoire) et ESSM (Eidgenössische Sportschule Magglingen, École fédérale de sport de Macolin) à connaître.
-- Albert Anker, « Turnstunde in Ins » : **1876**, date de la liste officielle des Prüfungsfragen (le slide indique 1879).
+- Magglingen : EZV **1942**, ETS **1944** ; Begriffe VU et ESSM à connaître.
+- Albert Anker, « Turnstunde in Ins » : 1879 sur le slide, 1876 dans la liste d'examen.
 - Rousseau = *méthode inactive* ; philanthropes = mesure et progression ; Pestalozzi = image négative de l'homme.
 - Ch. 4.4 Mädchenturnen : « kein Prüfungsstoff » dans le script, mais présent dans la liste 2026 : à clarifier avec le prof.
 

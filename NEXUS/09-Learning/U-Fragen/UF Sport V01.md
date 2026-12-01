@@ -51,3 +51,7 @@ tags:
 > [!question]- 9. Qu'est-ce qui change à l'époque hellénistique ?
 > **Réponse :** Lien à la polis plus faible, individualisation ; éducation en trois niveaux (élémentaire, gymnasion, académie) ; plus de place pour les femmes ; athlètes professionnels (synodoi) critiqués ; diététique.
 > **Concepts :** [[Kalokagathie]], [[Agon]]
+
+> [!question]- 10. (Image, 2 pts) Le saut en hauteur des Watussi : est-ce du sport ?
+> **Réponse :** Photo coloniale (rapport d'Adolf Friedrich von Mecklenburg, vers 1908) : un jeune Tutsi saute au-dessus d'une corde tendue à environ 2,50 m, en prenant appel sur une termitière, sous le regard d'Européens. Pour les Watussi, c'est un rite d'initiation : sauter sa propre taille fait de lui un membre à part entière de la tribu. Au sens large de Weiler, c'est du sport (performance entraînée pendant des années, distincte du travail). Au sens de Guttmann, non : finalité rituelle, pas de règles standardisées, pas d'égalité des chances ni de mesure fiable. D'où « sport » entre guillemets.
+> **Concepts :** [[Sport]], [[Origines du sport]]

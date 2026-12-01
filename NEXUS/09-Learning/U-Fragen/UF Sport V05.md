@@ -36,9 +36,10 @@ tags:
 > **Réponse :** Première participation des professionnels de la NBA (Michael Jordan). Symbole de la fin de l'amateurisme (aboli en 1981, pros dès 1988) et de la phase 5 : Jeux ouverts, médiatisés et commerciaux.
 > **Concepts :** [[Amateurisme]], [[Commercialisation des Jeux olympiques]]
 
-> [!question]- 6. (Image, 2 pts) Caricature de Beijing 2008 : « Olympic events for Chinese journalists ».
-> **Réponse :** Les disciplines olympiques détournées (obstacles bureaucratiques, lancer du marteau de juge, barres parallèles = prison) dénoncent la censure et la répression des journalistes, contraires à la promesse de 2001.
-> **Concepts :** [[Jeux olympiques de Beijing 2008 et 2022]]
+> [!question]- 6. (Image, 2 pts) Caricature de Beijing 2008 : un char d'assaut dont les roues sont les anneaux olympiques (« Vorschlag für ein Logo »).
+> **Réponse :** Le dessinateur propose ironiquement un logo pour Pékin 2008 : les anneaux deviennent les roues d'un char. Allusion à Tian'anmen (1989) et à la répression au Tibet au printemps 2008. Message : les Jeux servent de vitrine à un régime autoritaire, et le CIO couvre la répression alors que la Charte de 1994 interdit l'abus politique du sport et que la Chine avait promis des progrès sur les droits humains en 2001.
+> Dans le cours, une autre caricature (« Olympic events for Chinese journalists ») détourne les disciplines olympiques pour dénoncer la censure : obstacles bureaucratiques, marteau de juge, barres parallèles = barreaux de prison. Ce n'est pas celle de la liste d'examen.
+> **Concepts :** [[Jeux olympiques de Beijing 2008 et 2022]], [[Charte olympique]]
 
 > [!question]- 7. (MC) Vrai ou faux ? a) L'amateurisme est aboli en 1981. b) Le boycott de Moscou 1980 répond à l'invasion de l'Afghanistan. c) À Munich 1972, les Jeux sont annulés après l'attentat. d) Montréal 1976 est boycotté par des pays africains.
 > **Réponse :** a) vrai · b) vrai · c) faux (24 h d'interruption, « The Games must go on ») · d) vrai (contacts de la Nouvelle-Zélande avec l'Afrique du Sud).
@@ -51,3 +52,7 @@ tags:
 > [!question]- 9. Que se passe-t-il à Mexico en 1968 ?
 > **Réponse :** Avant les Jeux, l'armée tire sur des manifestants étudiants (Tlatelolco, nombre de morts inconnu). Pendant les Jeux, Tommie Smith et John Carlos lèvent le poing (Black Power) au podium du 200 m contre la discrimination raciale aux USA ; ils sont exclus.
 > **Concepts :** [[Périodisation des Jeux olympiques]], [[Neutralité politique du sport]]
+
+> [!question]- 10. (Image, 2 pts) #WhereIsPengShuai : la disparition de Peng Shuai (novembre 2021).
+> **Réponse :** Tweet de Serena Williams avec le mot-clé #WhereIsPengShuai, le 18.11.2021. La joueuse de tennis Peng Shuai avait accusé l'ancien vice-premier ministre Zhang Gaoli d'abus sexuel, puis avait disparu de la vie publique. Trois mois avant Pékin 2022, Bach se contente d'un appel vidéo (« elle va bien ») sans exiger d'enquête : le CIO relaie la version chinoise pour protéger ses Jeux. La WTA, elle, suspend ses tournois en Chine. L'image résume la crise de crédibilité du mouvement olympique.
+> **Concepts :** [[Jeux olympiques de Beijing 2008 et 2022]], [[Commercialisation des Jeux olympiques]]

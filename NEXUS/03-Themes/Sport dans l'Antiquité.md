@@ -49,9 +49,9 @@ Le [[Sport romain]] a mauvaise réputation : gladiateurs, chasses aux bêtes, pr
 ### ⚠️ Pièges d'examen
 - *Olympiade* = 4 ans, pas les jeux ; *Olympionike* = le vainqueur seulement.
 - *Kalos* = beau, *agathos* = bon (la liste des Prüfungsfragen inverse les deux).
-- Fin des Olympies : retenir **394** (une des 5 dates officielles de la liste d'examen) ; le ch. 2.5 du script écrit 393. Dans les faits, elles continuent au Ve s.
+- 394 (liste d'examen) ou 393 (ch. 2.5) : les Olympies continuent au Ve s.
 - *Mens sana in corpore sano* est romain (Juvénal) et ironique.
-- LZ 2 (Lernziel, objectif d'apprentissage) : toujours répondre « oui et non » avec les critères de Guttmann.
+- LZ 2 : toujours répondre « oui et non » avec les critères de Guttmann.
 
 ### Questions de synthèse
 > [!question]- Pourquoi faut-il mettre « sport » entre guillemets pour l'Antiquité ?

@@ -55,3 +55,24 @@ tags:
 > [!question]- 10. (MC) Vrai ou faux ? a) Jahn a inventé la barre fixe et les barres parallèles. b) L'ETV est fondé en 1848. c) Le Vorunterricht était obligatoire. d) L'obligatoire de 1874 concerne les garçons.
 > **Réponse :** a) vrai · b) faux (1832) · c) faux (volontaire, soutenu par la Confédération) · d) vrai.
 > **Concepts :** [[Turnen]], [[Instruction préparatoire]]
+
+> [!question]- 11. (Image, 2 pts) Magglingen, l'école de sport (photo vers 1950).
+> **Réponse :** Bâtiments bas et salle de gymnastique en forêt au-dessus de Bienne. Le projet de centre national bloquait sur le fédéralisme ; après Berlin 1936, la menace fasciste et la défense spirituelle en font une affaire nationale. 1942 : Centrale du Vorunterricht (EZV) ; 3.3.1944 : École fédérale de gymnastique et de sport, sous le DMF, d'abord pour former les cadres du Vorunterricht. Elle devient ensuite civile : J+S (1972), haute école (1998/99), Office fédéral du sport (BASPO).
+> **Concepts :** [[Instruction préparatoire]]
+
+> [!question]- 12. (Image, 2 pts) Le Turnen de Jahn, vers 1810.
+> **Réponse :** Place de Turnen arborée avec portiques et agrès, sur le modèle de la Hasenheide à Berlin (1811). Turnen national contre l'occupation napoléonienne : préparer la jeunesse à la libération et éduquer le peuple. Agrès inventés par Jahn (barre fixe, barres parallèles), égalité (tenue blanche, tutoiement), Riegen par niveau. Après le meurtre de Kotzebue, la Turnsperre (1820–1842) l'interdit ; des Turner réfugiés le diffusent en Suisse.
+> **Concepts :** [[Turnen]], [[Friedrich Ludwig Jahn]]
+
+> [!question]- 13. (Lernziel, 3 pts) Clarifiez les termes Sport, Turnen, Leibesübungen et Gymnastik.
+> **Réponse :** *Leibesübungen* : terme générique pour toutes les activités physiques, du XVIe au XIXe siècle. *Turnen* : éducation physique polyvalente à but national et civique (Jahn), aujourd'hui surtout engins et sol. *Sport* : modèle anglais fondé sur la compétition, la spécialisation, la mesure et le record ; devenu le terme générique actuel. *Gymnastik* : le mot le plus ancien (grec *gymnos*, nu) ; vers 1900, il désigne un mouvement centré sur la valeur propre du corps et le rythme, surtout féminin. Clias évite « Gymnastik » et « Turnen » et parle de *Kallisthenie* (beauté et force) pour les filles.
+> **Concepts :** [[Turnen]], [[Sport]]
+
+> [!question]- 14. (Lernziel, 3 pts) Quelles réserves la société oppose-t-elle au Turnen des femmes au début du XXe siècle ?
+> **Réponse :** Des réserves médicales : la femme est le « sexe faible », l'effort menacerait la fertilité et les organes. Des réserves esthétiques : idéal de grâce et de douceur, corset ; le Turnen féminin doit rester décoratif (Reigen) et éviter tout ce qui rend « masculin ». Des réserves morales et religieuses : pudeur, tenue, refus des exercices en public, opposition de l'Église catholique.
+> **Concepts :** [[Turnen]]
+
+> [!question]- 15. (Lernziel, 3 pts) Quels problèmes, propres aux filles ou communs aux deux sexes, freinent l'introduction du Mädchenturnen dans les écoles suisses ?
+> **Réponse :** Propres aux filles : aucune obligation fédérale avant 1972 (l'obligatoire de 1874 ne vise que les garçons), exigence d'enseignantes, débats sur la tenue, interdiction de se montrer en public, refus des cantons de l'imposer (1940). En 1944, 8 % des filles n'ont aucun Turnen (Uri 71 %, Nidwald 78 %). Communs aux deux sexes : manque de salles, surtout à la campagne et en montagne, maîtres mal formés, pauvreté des communes, pas de subventions fédérales aux installations avant 1972. La loi de 1972 règle enfin la question (3 leçons pour tous).
+> **Concepts :** [[Obligatoire du sport scolaire]]
+

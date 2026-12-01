@@ -52,7 +52,7 @@ La suite de l'histoire olympique, de la guerre froide à la crise actuelle, se t
 ### ⚠️ Pièges d'examen
 - Le congrès de 1894 est annoncé comme congrès sur **l'amateurisme**.
 - Berlin a été attribué en **1931**, avant Hitler.
-- Phase 4 : **dès 1948** (script : « 4. Phase ab 1948 ») ; 1952 = première participation soviétique (Helsinki), pas le début de la phase.
+- Phase 4 : 1952 (slides) ou 1948 (script).
 - La flamme date de 1928, le relais de 1936.
 - LZ 4 demande un **jugement** argumenté, pas seulement un résumé du débat.
 
@@ -61,7 +61,7 @@ La suite de l'histoire olympique, de la guerre froide à la crise actuelle, se t
 > L'idéalisation de l'Antiquité (fouilles, Curtius), les précurseurs (Wenlock, Zappas), le cosmopolitisme et l'industrialisation (voyages, communication), l'essor du sport et des rencontres internationales, et le projet pédagogique et pacifiste de Coubertin, qui veut aussi réformer l'éducation française après 1870.
 
 > [!question]- Quelles sont les phases des JO et leurs caractéristiques ?
-> 1896 : débuts incertains, Expositions universelles ; 1920 : consolidation (hiver, femmes, flamme) ; 1936 : emprise du fascisme ; 1948 : théâtre de la guerre froide (boycotts, attentat de Munich) ; 1984 : Jeux « ouverts » et commerciaux (amateurisme aboli en 1981, pros dès 1988).
+> 1896 : débuts incertains, Expositions universelles ; 1920 : consolidation (hiver, femmes, flamme) ; 1936 : emprise du fascisme ; 1948/52 : théâtre de la guerre froide (boycotts, attentat de Munich) ; 1984 : Jeux ouverts aux professionnels et commerciaux.
 
 > [!question]- En quoi Berlin 1936 révèle-t-il les contradictions de l'olympisme ?
 > Le CIO tient à la forme (garanties, Charte) et au mythe d'un sport apolitique, ce qui permet au régime de trahir l'esprit (discrimination, propagande). L'internationalité devient nationalisme, et l'indépendance du CIO se révèle illusoire.
